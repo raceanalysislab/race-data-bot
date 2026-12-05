@@ -1,8 +1,9 @@
 {
   "date": "2026-12-05",
-  "checked_at": "2026-12-05T03:06:21.345976+09:00",
+  "checked_at": "2026-12-05T09:54:58.181390+09:00",
   "blocked": false,
   "held_places": [
+    "江戸川",
     "徳山",
     "下関",
     "若松",
@@ -30,11 +31,60 @@
     {
       "name": "江戸川",
       "jcd": "03",
-      "held": false,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
-      "cutoffs": null
+      "held": true,
+      "next_race": 1,
+      "next_cutoff": "2026-12-05T10:59:00+09:00",
+      "next_display": "1R 10:59",
+      "cutoffs": [
+        {
+          "rno": 1,
+          "time": "10:59"
+        },
+        {
+          "rno": 2,
+          "time": "11:25"
+        },
+        {
+          "rno": 3,
+          "time": "11:51"
+        },
+        {
+          "rno": 4,
+          "time": "12:17"
+        },
+        {
+          "rno": 5,
+          "time": "12:43"
+        },
+        {
+          "rno": 6,
+          "time": "13:09"
+        },
+        {
+          "rno": 7,
+          "time": "13:35"
+        },
+        {
+          "rno": 8,
+          "time": "14:02"
+        },
+        {
+          "rno": 9,
+          "time": "14:30"
+        },
+        {
+          "rno": 10,
+          "time": "14:59"
+        },
+        {
+          "rno": 11,
+          "time": "15:29"
+        },
+        {
+          "rno": 12,
+          "time": "16:00"
+        }
+      ]
     },
     {
       "name": "平和島",
