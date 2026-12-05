@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "checked_at": "2026-12-05T09:54:58.181390+09:00",
+  "checked_at": "2026-12-05T17:42:42.544839+09:00",
   "blocked": false,
   "held_places": [
     "江戸川",
@@ -32,21 +32,21 @@
       "name": "江戸川",
       "jcd": "03",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-05T10:59:00+09:00",
-      "next_display": "1R 10:59",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
-          "time": "10:59"
+          "time": "11:02"
         },
         {
           "rno": 2,
-          "time": "11:25"
+          "time": "11:27"
         },
         {
           "rno": 3,
-          "time": "11:51"
+          "time": "11:52"
         },
         {
           "rno": 4,
@@ -216,9 +216,9 @@
       "name": "徳山",
       "jcd": "18",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-05T10:37:00+09:00",
-      "next_display": "1R 10:37",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
@@ -274,9 +274,9 @@
       "name": "下関",
       "jcd": "19",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-05T17:41:00+09:00",
-      "next_display": "1R 17:41",
+      "next_race": 2,
+      "next_cutoff": "2026-12-05T18:08:00+09:00",
+      "next_display": "2R 18:08",
       "cutoffs": [
         {
           "rno": 1,
@@ -332,9 +332,9 @@
       "name": "若松",
       "jcd": "20",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-05T15:20:00+09:00",
-      "next_display": "1R 15:20",
+      "next_race": 7,
+      "next_cutoff": "2026-12-05T17:52:00+09:00",
+      "next_display": "7R 17:52",
       "cutoffs": [
         {
           "rno": 1,
@@ -399,9 +399,9 @@
       "name": "福岡",
       "jcd": "22",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-05T10:43:00+09:00",
-      "next_display": "1R 10:43",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
