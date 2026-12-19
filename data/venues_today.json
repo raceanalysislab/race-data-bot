@@ -1,19 +1,21 @@
 {
-  "date": "2026-12-19",
-  "checked_at": "2026-12-19T23:44:25.493856+09:00",
+  "date": "2026-12-20",
+  "checked_at": "2026-12-20T03:56:31.427985+09:00",
   "blocked": false,
   "held_places": [
     "戸田",
     "多摩川",
+    "浜名湖",
     "蒲郡",
     "津",
-    "三国",
+    "びわこ",
     "尼崎",
     "鳴門",
     "児島",
     "宮島",
     "下関",
     "芦屋",
+    "唐津",
     "大村"
   ],
   "venues": [
@@ -30,9 +32,9 @@
       "name": "戸田",
       "jcd": "02",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:45:00+09:00",
+      "next_display": "1R 10:45",
       "cutoffs": [
         {
           "rno": 1,
@@ -106,9 +108,9 @@
       "name": "多摩川",
       "jcd": "05",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:20:00+09:00",
+      "next_display": "1R 10:20",
       "cutoffs": [
         {
           "rno": 1,
@@ -120,39 +122,39 @@
         },
         {
           "rno": 3,
-          "time": "11:16"
+          "time": "11:15"
         },
         {
           "rno": 4,
-          "time": "11:44"
+          "time": "11:42"
         },
         {
           "rno": 5,
-          "time": "12:17"
+          "time": "12:15"
         },
         {
           "rno": 6,
-          "time": "12:50"
+          "time": "12:48"
         },
         {
           "rno": 7,
-          "time": "13:18"
+          "time": "13:16"
         },
         {
           "rno": 8,
-          "time": "13:45"
+          "time": "13:43"
         },
         {
           "rno": 9,
-          "time": "14:12"
+          "time": "14:11"
         },
         {
           "rno": 10,
-          "time": "14:43"
+          "time": "14:40"
         },
         {
           "rno": 11,
-          "time": "15:14"
+          "time": "15:11"
         },
         {
           "rno": 12,
@@ -163,19 +165,68 @@
     {
       "name": "浜名湖",
       "jcd": "06",
-      "held": false,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
-      "cutoffs": null
+      "held": true,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:33:00+09:00",
+      "next_display": "1R 10:33",
+      "cutoffs": [
+        {
+          "rno": 1,
+          "time": "10:33"
+        },
+        {
+          "rno": 2,
+          "time": "10:58"
+        },
+        {
+          "rno": 3,
+          "time": "11:25"
+        },
+        {
+          "rno": 4,
+          "time": "11:53"
+        },
+        {
+          "rno": 5,
+          "time": "12:25"
+        },
+        {
+          "rno": 6,
+          "time": "12:54"
+        },
+        {
+          "rno": 7,
+          "time": "13:22"
+        },
+        {
+          "rno": 8,
+          "time": "13:54"
+        },
+        {
+          "rno": 9,
+          "time": "14:34"
+        },
+        {
+          "rno": 10,
+          "time": "15:06"
+        },
+        {
+          "rno": 11,
+          "time": "15:33"
+        },
+        {
+          "rno": 12,
+          "time": "16:00"
+        }
+      ]
     },
     {
       "name": "蒲郡",
       "jcd": "07",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T15:17:00+09:00",
+      "next_display": "1R 15:17",
       "cutoffs": [
         {
           "rno": 1,
@@ -195,31 +246,31 @@
         },
         {
           "rno": 5,
-          "time": "17:01"
+          "time": "16:59"
         },
         {
           "rno": 6,
-          "time": "17:31"
+          "time": "17:29"
         },
         {
           "rno": 7,
-          "time": "18:00"
+          "time": "17:58"
         },
         {
           "rno": 8,
-          "time": "18:32"
+          "time": "18:27"
         },
         {
           "rno": 9,
-          "time": "19:05"
+          "time": "18:58"
         },
         {
           "rno": 10,
-          "time": "19:33"
+          "time": "19:27"
         },
         {
           "rno": 11,
-          "time": "19:59"
+          "time": "19:53"
         },
         {
           "rno": 12,
@@ -240,9 +291,9 @@
       "name": "津",
       "jcd": "09",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:28:00+09:00",
+      "next_display": "1R 10:28",
       "cutoffs": [
         {
           "rno": 1,
@@ -297,69 +348,69 @@
     {
       "name": "三国",
       "jcd": "10",
-      "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
-      "cutoffs": [
-        {
-          "rno": 1,
-          "time": "8:51"
-        },
-        {
-          "rno": 2,
-          "time": "9:17"
-        },
-        {
-          "rno": 3,
-          "time": "9:43"
-        },
-        {
-          "rno": 4,
-          "time": "10:09"
-        },
-        {
-          "rno": 5,
-          "time": "10:38"
-        },
-        {
-          "rno": 6,
-          "time": "11:09"
-        },
-        {
-          "rno": 7,
-          "time": "11:41"
-        },
-        {
-          "rno": 8,
-          "time": "12:12"
-        },
-        {
-          "rno": 9,
-          "time": "12:45"
-        },
-        {
-          "rno": 10,
-          "time": "13:20"
-        },
-        {
-          "rno": 11,
-          "time": "13:52"
-        },
-        {
-          "rno": 12,
-          "time": "14:27"
-        }
-      ]
-    },
-    {
-      "name": "びわこ",
-      "jcd": "11",
       "held": false,
       "next_race": null,
       "next_cutoff": null,
       "next_display": null,
       "cutoffs": null
+    },
+    {
+      "name": "びわこ",
+      "jcd": "11",
+      "held": true,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:26:00+09:00",
+      "next_display": "1R 10:26",
+      "cutoffs": [
+        {
+          "rno": 1,
+          "time": "10:26"
+        },
+        {
+          "rno": 2,
+          "time": "10:51"
+        },
+        {
+          "rno": 3,
+          "time": "11:18"
+        },
+        {
+          "rno": 4,
+          "time": "11:50"
+        },
+        {
+          "rno": 5,
+          "time": "12:18"
+        },
+        {
+          "rno": 6,
+          "time": "12:51"
+        },
+        {
+          "rno": 7,
+          "time": "13:19"
+        },
+        {
+          "rno": 8,
+          "time": "13:52"
+        },
+        {
+          "rno": 9,
+          "time": "14:18"
+        },
+        {
+          "rno": 10,
+          "time": "14:45"
+        },
+        {
+          "rno": 11,
+          "time": "15:15"
+        },
+        {
+          "rno": 12,
+          "time": "15:44"
+        }
+      ]
     },
     {
       "name": "住之江",
@@ -374,45 +425,45 @@
       "name": "尼崎",
       "jcd": "13",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:36:00+09:00",
+      "next_display": "1R 10:36",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "10:35"
+          "time": "10:36"
         },
         {
           "rno": 2,
-          "time": "10:59"
+          "time": "11:21"
         },
         {
           "rno": 3,
-          "time": "11:25"
+          "time": "11:46"
         },
         {
           "rno": 4,
-          "time": "11:49"
+          "time": "12:13"
         },
         {
           "rno": 5,
-          "time": "12:12"
+          "time": "12:40"
         },
         {
           "rno": 6,
-          "time": "12:44"
+          "time": "13:07"
         },
         {
           "rno": 7,
-          "time": "13:11"
+          "time": "13:36"
         },
         {
           "rno": 8,
-          "time": "13:38"
+          "time": "14:04"
         },
         {
           "rno": 9,
-          "time": "14:18"
+          "time": "14:32"
         },
         {
           "rno": 10,
@@ -420,7 +471,7 @@
         },
         {
           "rno": 11,
-          "time": "15:32"
+          "time": "15:31"
         },
         {
           "rno": 12,
@@ -432,9 +483,9 @@
       "name": "鳴門",
       "jcd": "14",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T08:35:00+09:00",
+      "next_display": "1R 8:35",
       "cutoffs": [
         {
           "rno": 1,
@@ -499,53 +550,53 @@
       "name": "児島",
       "jcd": "16",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:43:00+09:00",
+      "next_display": "1R 10:43",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "10:44"
+          "time": "10:43"
         },
         {
           "rno": 2,
-          "time": "11:19"
+          "time": "11:10"
         },
         {
           "rno": 3,
-          "time": "11:53"
+          "time": "11:44"
         },
         {
           "rno": 4,
-          "time": "12:21"
+          "time": "12:20"
         },
         {
           "rno": 5,
-          "time": "12:48"
+          "time": "12:47"
         },
         {
           "rno": 6,
-          "time": "13:16"
+          "time": "13:15"
         },
         {
           "rno": 7,
-          "time": "13:43"
+          "time": "13:42"
         },
         {
           "rno": 8,
-          "time": "14:10"
+          "time": "14:09"
         },
         {
           "rno": 9,
-          "time": "14:41"
+          "time": "14:38"
         },
         {
           "rno": 10,
-          "time": "15:12"
+          "time": "15:09"
         },
         {
           "rno": 11,
-          "time": "15:44"
+          "time": "15:39"
         },
         {
           "rno": 12,
@@ -557,37 +608,37 @@
       "name": "宮島",
       "jcd": "17",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T10:16:00+09:00",
+      "next_display": "1R 10:16",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "10:18"
+          "time": "10:16"
         },
         {
           "rno": 2,
-          "time": "10:42"
+          "time": "10:40"
         },
         {
           "rno": 3,
-          "time": "11:07"
+          "time": "11:05"
         },
         {
           "rno": 4,
-          "time": "11:32"
+          "time": "11:34"
         },
         {
           "rno": 5,
-          "time": "12:01"
+          "time": "12:03"
         },
         {
           "rno": 6,
-          "time": "12:32"
+          "time": "12:27"
         },
         {
           "rno": 7,
-          "time": "12:59"
+          "time": "12:58"
         },
         {
           "rno": 8,
@@ -595,7 +646,7 @@
         },
         {
           "rno": 9,
-          "time": "13:50"
+          "time": "13:58"
         },
         {
           "rno": 10,
@@ -603,11 +654,11 @@
         },
         {
           "rno": 11,
-          "time": "14:52"
+          "time": "14:48"
         },
         {
           "rno": 12,
-          "time": "15:23"
+          "time": "15:20"
         }
       ]
     },
@@ -624,13 +675,13 @@
       "name": "下関",
       "jcd": "19",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T15:22:00+09:00",
+      "next_display": "1R 15:22",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "15:21"
+          "time": "15:22"
         },
         {
           "rno": 2,
@@ -646,23 +697,23 @@
         },
         {
           "rno": 5,
-          "time": "17:11"
+          "time": "17:09"
         },
         {
           "rno": 6,
-          "time": "17:41"
+          "time": "17:39"
         },
         {
           "rno": 7,
-          "time": "18:11"
+          "time": "18:09"
         },
         {
           "rno": 8,
-          "time": "18:43"
+          "time": "18:38"
         },
         {
           "rno": 9,
-          "time": "19:15"
+          "time": "19:09"
         },
         {
           "rno": 10,
@@ -670,7 +721,7 @@
         },
         {
           "rno": 11,
-          "time": "20:10"
+          "time": "20:07"
         },
         {
           "rno": 12,
@@ -691,9 +742,76 @@
       "name": "芦屋",
       "jcd": "21",
       "held": true,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T08:51:00+09:00",
+      "next_display": "1R 8:51",
+      "cutoffs": [
+        {
+          "rno": 1,
+          "time": "8:51"
+        },
+        {
+          "rno": 2,
+          "time": "9:17"
+        },
+        {
+          "rno": 3,
+          "time": "9:43"
+        },
+        {
+          "rno": 4,
+          "time": "10:09"
+        },
+        {
+          "rno": 5,
+          "time": "10:38"
+        },
+        {
+          "rno": 6,
+          "time": "11:07"
+        },
+        {
+          "rno": 7,
+          "time": "11:36"
+        },
+        {
+          "rno": 8,
+          "time": "12:09"
+        },
+        {
+          "rno": 9,
+          "time": "12:43"
+        },
+        {
+          "rno": 10,
+          "time": "13:13"
+        },
+        {
+          "rno": 11,
+          "time": "13:50"
+        },
+        {
+          "rno": 12,
+          "time": "14:28"
+        }
+      ]
+    },
+    {
+      "name": "福岡",
+      "jcd": "22",
+      "held": false,
       "next_race": null,
       "next_cutoff": null,
       "next_display": null,
+      "cutoffs": null
+    },
+    {
+      "name": "唐津",
+      "jcd": "23",
+      "held": true,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T08:43:00+09:00",
+      "next_display": "1R 8:43",
       "cutoffs": [
         {
           "rno": 1,
@@ -713,19 +831,19 @@
         },
         {
           "rno": 5,
-          "time": "10:31"
+          "time": "10:30"
         },
         {
           "rno": 6,
-          "time": "11:02"
+          "time": "11:00"
         },
         {
           "rno": 7,
-          "time": "11:34"
+          "time": "11:29"
         },
         {
           "rno": 8,
-          "time": "12:03"
+          "time": "12:01"
         },
         {
           "rno": 9,
@@ -737,7 +855,7 @@
         },
         {
           "rno": 11,
-          "time": "13:42"
+          "time": "13:45"
         },
         {
           "rno": 12,
@@ -746,30 +864,12 @@
       ]
     },
     {
-      "name": "福岡",
-      "jcd": "22",
-      "held": false,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
-      "cutoffs": null
-    },
-    {
-      "name": "唐津",
-      "jcd": "23",
-      "held": false,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
-      "cutoffs": null
-    },
-    {
       "name": "大村",
       "jcd": "24",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2026-12-20T14:57:00+09:00",
+      "next_display": "1R 14:57",
       "cutoffs": [
         {
           "rno": 1,
@@ -785,35 +885,35 @@
         },
         {
           "rno": 4,
-          "time": "16:22"
+          "time": "16:21"
         },
         {
           "rno": 5,
-          "time": "16:51"
+          "time": "16:49"
         },
         {
           "rno": 6,
-          "time": "17:20"
+          "time": "17:17"
         },
         {
           "rno": 7,
-          "time": "17:49"
+          "time": "17:46"
         },
         {
           "rno": 8,
-          "time": "18:22"
+          "time": "18:16"
         },
         {
           "rno": 9,
-          "time": "18:55"
+          "time": "18:47"
         },
         {
           "rno": 10,
-          "time": "19:28"
+          "time": "19:20"
         },
         {
           "rno": 11,
-          "time": "20:04"
+          "time": "19:57"
         },
         {
           "rno": 12,
