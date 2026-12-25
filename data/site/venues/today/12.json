@@ -1,66 +1,66 @@
 {
   "slot": "today",
-  "date": "2026-12-16",
+  "date": "2026-12-26",
   "name": "住之江",
   "jcd": "12",
-  "next_race": null,
-  "next_display": null,
-  "day": 5,
+  "next_race": 1,
+  "next_display": "1R 12:02",
+  "day": 1,
   "total_days": null,
-  "day_label": "最終日",
-  "grade_label": "一般",
-  "event_title": "スポニチ杯争奪住之江選手権競走",
-  "first_race_time": "15:17",
-  "card_band": "evening",
-  "card_tone": "evening",
+  "day_label": "初日",
+  "grade_label": "G3",
+  "event_title": "クイーンズクライマックス／G3QCシリーズ",
+  "first_race_time": "12:02",
+  "card_band": "day",
+  "card_tone": "day",
   "race_times": [
     {
       "rno": 1,
-      "cutoff": "15:17"
+      "cutoff": "12:02"
     },
     {
       "rno": 2,
-      "cutoff": "15:43"
+      "cutoff": "12:30"
     },
     {
       "rno": 3,
-      "cutoff": "16:06"
+      "cutoff": "12:58"
     },
     {
       "rno": 4,
-      "cutoff": "16:28"
+      "cutoff": "13:26"
     },
     {
       "rno": 5,
-      "cutoff": "16:50"
+      "cutoff": "13:55"
     },
     {
       "rno": 6,
-      "cutoff": "17:15"
+      "cutoff": "14:24"
     },
     {
       "rno": 7,
-      "cutoff": "17:40"
+      "cutoff": "14:55"
     },
     {
       "rno": 8,
-      "cutoff": "18:06"
+      "cutoff": "15:26"
     },
     {
       "rno": 9,
-      "cutoff": "18:39"
+      "cutoff": "15:58"
     },
     {
       "rno": 10,
-      "cutoff": "19:11"
+      "cutoff": "16:31"
     },
     {
       "rno": 11,
-      "cutoff": "19:47"
+      "cutoff": "17:05"
     },
     {
       "rno": 12,
-      "cutoff": "20:30"
+      "cutoff": "17:40"
     }
   ]
 }
