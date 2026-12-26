@@ -1,34 +1,34 @@
 {
   "slot": "today",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "name": "常滑",
   "jcd": "08",
-  "next_race": null,
-  "next_display": null,
-  "day": 5,
+  "next_race": 1,
+  "next_display": "1R 10:19",
+  "day": 6,
   "total_days": null,
-  "day_label": "5日目",
+  "day_label": "最終日",
   "grade_label": "一般",
   "event_title": "中日ドラゴンズ杯",
-  "first_race_time": "10:17",
+  "first_race_time": "10:19",
   "card_band": "day",
   "card_tone": "day",
   "race_times": [
     {
       "rno": 1,
-      "cutoff": "10:17"
+      "cutoff": "10:19"
     },
     {
       "rno": 2,
-      "cutoff": "10:44"
+      "cutoff": "10:48"
     },
     {
       "rno": 3,
-      "cutoff": "11:12"
+      "cutoff": "11:16"
     },
     {
       "rno": 4,
-      "cutoff": "11:41"
+      "cutoff": "11:42"
     },
     {
       "rno": 5,
@@ -52,11 +52,11 @@
     },
     {
       "rno": 10,
-      "cutoff": "14:36"
+      "cutoff": "14:42"
     },
     {
       "rno": 11,
-      "cutoff": "15:07"
+      "cutoff": "15:08"
     },
     {
       "rno": 12,
