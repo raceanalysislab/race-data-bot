@@ -1,34 +1,34 @@
 {
   "slot": "today",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "name": "唐津",
   "jcd": "23",
-  "next_race": null,
-  "next_display": null,
-  "day": 2,
+  "next_race": 1,
+  "next_display": "1R 08:41",
+  "day": 3,
   "total_days": null,
-  "day_label": "2日目",
+  "day_label": "3日目",
   "grade_label": "一般",
   "event_title": "佐賀県選手権 唐津ぴ〜ぷる杯",
-  "first_race_time": "08:43",
+  "first_race_time": "08:41",
   "card_band": "morning",
   "card_tone": "morning",
   "race_times": [
     {
       "rno": 1,
-      "cutoff": "08:43"
+      "cutoff": "08:41"
     },
     {
       "rno": 2,
-      "cutoff": "09:09"
+      "cutoff": "09:07"
     },
     {
       "rno": 3,
-      "cutoff": "09:35"
+      "cutoff": "09:33"
     },
     {
       "rno": 4,
-      "cutoff": "10:01"
+      "cutoff": "09:59"
     },
     {
       "rno": 5,
@@ -36,11 +36,11 @@
     },
     {
       "rno": 6,
-      "cutoff": "11:02"
+      "cutoff": "11:00"
     },
     {
       "rno": 7,
-      "cutoff": "11:31"
+      "cutoff": "11:29"
     },
     {
       "rno": 8,
@@ -48,7 +48,7 @@
     },
     {
       "rno": 9,
-      "cutoff": "12:28"
+      "cutoff": "12:36"
     },
     {
       "rno": 10,
@@ -56,11 +56,11 @@
     },
     {
       "rno": 11,
-      "cutoff": "13:41"
+      "cutoff": "13:39"
     },
     {
       "rno": 12,
-      "cutoff": "14:21"
+      "cutoff": "14:10"
     }
   ]
 }
