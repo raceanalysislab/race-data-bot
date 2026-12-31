@@ -1,9 +1,8 @@
 {
-  "date": "2026-12-31",
-  "checked_at": "2026-12-31T23:21:26.087134+09:00",
+  "date": "2027-01-01",
+  "checked_at": "2027-01-01T06:01:48.918283+09:00",
   "blocked": false,
   "held_places": [
-    "多摩川",
     "常滑",
     "津",
     "下関",
@@ -51,60 +50,11 @@
     {
       "name": "多摩川",
       "jcd": "05",
-      "held": true,
+      "held": false,
       "next_race": null,
       "next_cutoff": null,
       "next_display": null,
-      "cutoffs": [
-        {
-          "rno": 1,
-          "time": "10:30"
-        },
-        {
-          "rno": 2,
-          "time": "10:57"
-        },
-        {
-          "rno": 3,
-          "time": "11:25"
-        },
-        {
-          "rno": 4,
-          "time": "11:52"
-        },
-        {
-          "rno": 5,
-          "time": "12:19"
-        },
-        {
-          "rno": 6,
-          "time": "12:46"
-        },
-        {
-          "rno": 7,
-          "time": "13:13"
-        },
-        {
-          "rno": 8,
-          "time": "13:43"
-        },
-        {
-          "rno": 9,
-          "time": "14:13"
-        },
-        {
-          "rno": 10,
-          "time": "14:42"
-        },
-        {
-          "rno": 11,
-          "time": "15:12"
-        },
-        {
-          "rno": 12,
-          "time": "15:45"
-        }
-      ]
+      "cutoffs": null
     },
     {
       "name": "浜名湖",
@@ -128,33 +78,33 @@
       "name": "常滑",
       "jcd": "08",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2027-01-01T10:16:00+09:00",
+      "next_display": "1R 10:16",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "10:17"
+          "time": "10:16"
         },
         {
           "rno": 2,
-          "time": "10:43"
+          "time": "10:42"
         },
         {
           "rno": 3,
-          "time": "11:10"
+          "time": "11:08"
         },
         {
           "rno": 4,
-          "time": "11:37"
+          "time": "11:34"
         },
         {
           "rno": 5,
-          "time": "12:03"
+          "time": "12:01"
         },
         {
           "rno": 6,
-          "time": "12:31"
+          "time": "12:29"
         },
         {
           "rno": 7,
@@ -162,19 +112,19 @@
         },
         {
           "rno": 8,
-          "time": "13:29"
+          "time": "13:27"
         },
         {
           "rno": 9,
-          "time": "13:58"
+          "time": "13:57"
         },
         {
           "rno": 10,
-          "time": "14:28"
+          "time": "14:27"
         },
         {
           "rno": 11,
-          "time": "15:00"
+          "time": "15:03"
         },
         {
           "rno": 12,
@@ -186,57 +136,57 @@
       "name": "津",
       "jcd": "09",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2027-01-01T10:29:00+09:00",
+      "next_display": "1R 10:29",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "10:34"
+          "time": "10:29"
         },
         {
           "rno": 2,
-          "time": "11:04"
+          "time": "10:59"
         },
         {
           "rno": 3,
-          "time": "11:31"
+          "time": "11:28"
         },
         {
           "rno": 4,
-          "time": "11:57"
+          "time": "11:55"
         },
         {
           "rno": 5,
-          "time": "12:24"
+          "time": "12:22"
         },
         {
           "rno": 6,
-          "time": "12:54"
+          "time": "12:51"
         },
         {
           "rno": 7,
-          "time": "13:21"
+          "time": "13:20"
         },
         {
           "rno": 8,
-          "time": "13:48"
+          "time": "13:49"
         },
         {
           "rno": 9,
-          "time": "14:17"
+          "time": "14:23"
         },
         {
           "rno": 10,
-          "time": "14:48"
+          "time": "14:57"
         },
         {
           "rno": 11,
-          "time": "15:27"
+          "time": "15:34"
         },
         {
           "rno": 12,
-          "time": "16:03"
+          "time": "16:13"
         }
       ]
     },
@@ -325,57 +275,57 @@
       "name": "下関",
       "jcd": "19",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2027-01-01T15:21:00+09:00",
+      "next_display": "1R 15:21",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "15:17"
+          "time": "15:21"
         },
         {
           "rno": 2,
-          "time": "15:41"
+          "time": "15:46"
         },
         {
           "rno": 3,
-          "time": "16:06"
+          "time": "16:11"
         },
         {
           "rno": 4,
-          "time": "16:35"
+          "time": "16:38"
         },
         {
           "rno": 5,
-          "time": "17:01"
+          "time": "17:06"
         },
         {
           "rno": 6,
-          "time": "17:25"
+          "time": "17:31"
         },
         {
           "rno": 7,
-          "time": "17:52"
+          "time": "17:58"
         },
         {
           "rno": 8,
-          "time": "18:22"
+          "time": "18:28"
         },
         {
           "rno": 9,
-          "time": "18:52"
+          "time": "18:58"
         },
         {
           "rno": 10,
-          "time": "19:24"
+          "time": "19:36"
         },
         {
           "rno": 11,
-          "time": "20:02"
+          "time": "20:08"
         },
         {
           "rno": 12,
-          "time": "20:31"
+          "time": "20:36"
         }
       ]
     },
@@ -410,57 +360,57 @@
       "name": "唐津",
       "jcd": "23",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2027-01-01T08:55:00+09:00",
+      "next_display": "1R 8:55",
       "cutoffs": [
         {
           "rno": 1,
-          "time": "8:41"
+          "time": "8:55"
         },
         {
           "rno": 2,
-          "time": "9:07"
+          "time": "9:21"
         },
         {
           "rno": 3,
-          "time": "9:35"
+          "time": "9:47"
         },
         {
           "rno": 4,
-          "time": "10:01"
+          "time": "10:13"
         },
         {
           "rno": 5,
-          "time": "10:28"
+          "time": "10:44"
         },
         {
           "rno": 6,
-          "time": "11:00"
+          "time": "11:12"
         },
         {
           "rno": 7,
-          "time": "11:29"
+          "time": "11:46"
         },
         {
           "rno": 8,
-          "time": "11:59"
+          "time": "12:17"
         },
         {
           "rno": 9,
-          "time": "12:36"
+          "time": "12:48"
         },
         {
           "rno": 10,
-          "time": "13:05"
+          "time": "13:18"
         },
         {
           "rno": 11,
-          "time": "13:39"
+          "time": "13:52"
         },
         {
           "rno": 12,
-          "time": "14:10"
+          "time": "14:30"
         }
       ]
     },
@@ -468,9 +418,9 @@
       "name": "大村",
       "jcd": "24",
       "held": true,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
+      "next_race": 1,
+      "next_cutoff": "2027-01-01T17:41:00+09:00",
+      "next_display": "1R 17:41",
       "cutoffs": [
         {
           "rno": 1,
@@ -514,11 +464,11 @@
         },
         {
           "rno": 11,
-          "time": "22:18"
+          "time": "22:16"
         },
         {
           "rno": 12,
-          "time": "22:43"
+          "time": "22:41"
         }
       ]
     }
