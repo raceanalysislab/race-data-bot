@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "checked_at": "2026-12-31T09:01:10.145992+09:00",
+  "checked_at": "2026-12-31T15:01:38.307515+09:00",
   "blocked": false,
   "held_places": [
     "多摩川",
@@ -52,9 +52,9 @@
       "name": "多摩川",
       "jcd": "05",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-31T10:30:00+09:00",
-      "next_display": "1R 10:30",
+      "next_race": 11,
+      "next_cutoff": "2026-12-31T15:12:00+09:00",
+      "next_display": "11R 15:12",
       "cutoffs": [
         {
           "rno": 1,
@@ -128,9 +128,9 @@
       "name": "常滑",
       "jcd": "08",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-31T10:17:00+09:00",
-      "next_display": "1R 10:17",
+      "next_race": 12,
+      "next_cutoff": "2026-12-31T15:40:00+09:00",
+      "next_display": "12R 15:40",
       "cutoffs": [
         {
           "rno": 1,
@@ -186,9 +186,9 @@
       "name": "津",
       "jcd": "09",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-31T10:34:00+09:00",
-      "next_display": "1R 10:34",
+      "next_race": 11,
+      "next_cutoff": "2026-12-31T15:27:00+09:00",
+      "next_display": "11R 15:27",
       "cutoffs": [
         {
           "rno": 1,
@@ -410,9 +410,9 @@
       "name": "唐津",
       "jcd": "23",
       "held": true,
-      "next_race": 2,
-      "next_cutoff": "2026-12-31T09:07:00+09:00",
-      "next_display": "2R 9:07",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
@@ -424,11 +424,11 @@
         },
         {
           "rno": 3,
-          "time": "9:33"
+          "time": "9:35"
         },
         {
           "rno": 4,
-          "time": "9:59"
+          "time": "10:01"
         },
         {
           "rno": 5,
