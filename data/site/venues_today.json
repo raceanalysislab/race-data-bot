@@ -1,31 +1,295 @@
 [
   {
     "slot": "today",
-    "date": "2026-04-10",
+    "date": "2026-12-31",
     "name": "大村",
     "jcd": "24",
-    "next_race": 10,
-    "next_display": "10R 19:25",
-    "day": 4,
+    "next_race": null,
+    "next_display": null,
+    "day": 1,
     "total_days": null,
-    "day_label": "4日目",
+    "day_label": "初日",
     "grade_label": "一般",
-    "event_title": "BTS鹿島開設11周年記念 肥前鹿島干潟杯",
-    "first_race_time": "15:19",
+    "event_title": "MNボートレースin大村 11 新春特選レース",
+    "first_race_time": "17:41",
+    "card_band": "night",
+    "card_tone": "night",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "17:41"
+      },
+      {
+        "rno": 2,
+        "cutoff": "18:08"
+      },
+      {
+        "rno": 3,
+        "cutoff": "18:34"
+      },
+      {
+        "rno": 4,
+        "cutoff": "19:03"
+      },
+      {
+        "rno": 5,
+        "cutoff": "19:30"
+      },
+      {
+        "rno": 6,
+        "cutoff": "19:56"
+      },
+      {
+        "rno": 7,
+        "cutoff": "20:25"
+      },
+      {
+        "rno": 8,
+        "cutoff": "20:53"
+      },
+      {
+        "rno": 9,
+        "cutoff": "21:16"
+      },
+      {
+        "rno": 10,
+        "cutoff": "21:39"
+      },
+      {
+        "rno": 11,
+        "cutoff": "22:02"
+      },
+      {
+        "rno": 12,
+        "cutoff": "22:25"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "唐津",
+    "jcd": "23",
+    "next_race": null,
+    "next_display": null,
+    "day": 3,
+    "total_days": null,
+    "day_label": "3日目",
+    "grade_label": "一般",
+    "event_title": "佐賀県選手権 唐津ぴ〜ぷる杯",
+    "first_race_time": "08:41",
+    "card_band": "morning",
+    "card_tone": "morning",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "08:41"
+      },
+      {
+        "rno": 2,
+        "cutoff": "09:07"
+      },
+      {
+        "rno": 3,
+        "cutoff": "09:33"
+      },
+      {
+        "rno": 4,
+        "cutoff": "09:59"
+      },
+      {
+        "rno": 5,
+        "cutoff": "10:28"
+      },
+      {
+        "rno": 6,
+        "cutoff": "11:00"
+      },
+      {
+        "rno": 7,
+        "cutoff": "11:29"
+      },
+      {
+        "rno": 8,
+        "cutoff": "11:59"
+      },
+      {
+        "rno": 9,
+        "cutoff": "12:36"
+      },
+      {
+        "rno": 10,
+        "cutoff": "13:05"
+      },
+      {
+        "rno": 11,
+        "cutoff": "13:39"
+      },
+      {
+        "rno": 12,
+        "cutoff": "14:10"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "芦屋",
+    "jcd": "21",
+    "next_race": null,
+    "next_display": null,
+    "day": 3,
+    "total_days": null,
+    "day_label": "3日目",
+    "grade_label": "一般",
+    "event_title": "日刊スポーツ杯争奪福岡県内選手権大会",
+    "first_race_time": "08:53",
+    "card_band": "morning",
+    "card_tone": "morning",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "08:53"
+      },
+      {
+        "rno": 2,
+        "cutoff": "09:19"
+      },
+      {
+        "rno": 3,
+        "cutoff": "09:45"
+      },
+      {
+        "rno": 4,
+        "cutoff": "10:11"
+      },
+      {
+        "rno": 5,
+        "cutoff": "10:39"
+      },
+      {
+        "rno": 6,
+        "cutoff": "11:07"
+      },
+      {
+        "rno": 7,
+        "cutoff": "11:36"
+      },
+      {
+        "rno": 8,
+        "cutoff": "12:09"
+      },
+      {
+        "rno": 9,
+        "cutoff": "12:44"
+      },
+      {
+        "rno": 10,
+        "cutoff": "13:17"
+      },
+      {
+        "rno": 11,
+        "cutoff": "13:51"
+      },
+      {
+        "rno": 12,
+        "cutoff": "14:26"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "若松",
+    "jcd": "20",
+    "next_race": null,
+    "next_display": null,
+    "day": 5,
+    "total_days": null,
+    "day_label": "5日目",
+    "grade_label": "一般",
+    "event_title": "スポーツ報知杯年またぎ特選競走",
+    "first_race_time": "15:15",
     "card_band": "evening",
     "card_tone": "evening",
     "race_times": [
       {
         "rno": 1,
-        "cutoff": "15:19"
+        "cutoff": "15:15"
       },
       {
         "rno": 2,
-        "cutoff": "15:46"
+        "cutoff": "15:59"
       },
       {
         "rno": 3,
-        "cutoff": "16:12"
+        "cutoff": "16:29"
+      },
+      {
+        "rno": 4,
+        "cutoff": "16:53"
+      },
+      {
+        "rno": 5,
+        "cutoff": "17:19"
+      },
+      {
+        "rno": 6,
+        "cutoff": "17:47"
+      },
+      {
+        "rno": 7,
+        "cutoff": "18:15"
+      },
+      {
+        "rno": 8,
+        "cutoff": "18:46"
+      },
+      {
+        "rno": 9,
+        "cutoff": "19:18"
+      },
+      {
+        "rno": 10,
+        "cutoff": "19:49"
+      },
+      {
+        "rno": 11,
+        "cutoff": "20:18"
+      },
+      {
+        "rno": 12,
+        "cutoff": "20:45"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "下関",
+    "jcd": "19",
+    "next_race": null,
+    "next_display": null,
+    "day": 3,
+    "total_days": null,
+    "day_label": "3日目",
+    "grade_label": "一般",
+    "event_title": "下関市議会議長杯争奪クリスタルカップお正月特選",
+    "first_race_time": "15:17",
+    "card_band": "evening",
+    "card_tone": "evening",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "15:17"
+      },
+      {
+        "rno": 2,
+        "cutoff": "15:41"
+      },
+      {
+        "rno": 3,
+        "cutoff": "16:06"
       },
       {
         "rno": 4,
@@ -37,73 +301,73 @@
       },
       {
         "rno": 6,
-        "cutoff": "17:28"
+        "cutoff": "17:25"
       },
       {
         "rno": 7,
-        "cutoff": "17:55"
+        "cutoff": "17:52"
       },
       {
         "rno": 8,
-        "cutoff": "18:23"
+        "cutoff": "18:22"
       },
       {
         "rno": 9,
-        "cutoff": "18:54"
+        "cutoff": "18:52"
       },
       {
         "rno": 10,
-        "cutoff": "19:25"
+        "cutoff": "19:24"
       },
       {
         "rno": 11,
-        "cutoff": "19:58"
+        "cutoff": "20:02"
       },
       {
         "rno": 12,
-        "cutoff": "20:30"
+        "cutoff": "20:31"
       }
     ]
   },
   {
     "slot": "today",
-    "date": "2026-04-10",
-    "name": "唐津",
-    "jcd": "23",
+    "date": "2026-12-31",
+    "name": "徳山",
+    "jcd": "18",
     "next_race": null,
     "next_display": null,
-    "day": 3,
+    "day": 1,
     "total_days": null,
-    "day_label": "3日目",
-    "grade_label": "G3",
-    "event_title": "オールレディース Spring Cup",
-    "first_race_time": "08:44",
+    "day_label": "初日",
+    "grade_label": "一般",
+    "event_title": "九州スポーツ杯争奪西京波者決定戦",
+    "first_race_time": "08:47",
     "card_band": "morning",
     "card_tone": "morning",
     "race_times": [
       {
         "rno": 1,
-        "cutoff": "08:44"
+        "cutoff": "08:47"
       },
       {
         "rno": 2,
-        "cutoff": "09:10"
+        "cutoff": "09:13"
       },
       {
         "rno": 3,
-        "cutoff": "09:36"
+        "cutoff": "09:39"
       },
       {
         "rno": 4,
-        "cutoff": "10:02"
+        "cutoff": "10:05"
       },
       {
         "rno": 5,
-        "cutoff": "10:34"
+        "cutoff": "10:33"
       },
       {
         "rno": 6,
-        "cutoff": "11:03"
+        "cutoff": "11:02"
       },
       {
         "rno": 7,
@@ -111,29 +375,29 @@
       },
       {
         "rno": 8,
-        "cutoff": "12:05"
+        "cutoff": "12:07"
       },
       {
         "rno": 9,
-        "cutoff": "12:38"
+        "cutoff": "12:39"
       },
       {
         "rno": 10,
-        "cutoff": "13:13"
+        "cutoff": "13:11"
       },
       {
         "rno": 11,
-        "cutoff": "13:50"
+        "cutoff": "13:44"
       },
       {
         "rno": 12,
-        "cutoff": "14:30"
+        "cutoff": "14:21"
       }
     ]
   },
   {
     "slot": "today",
-    "date": "2026-04-10",
+    "date": "2026-12-31",
     "name": "宮島",
     "jcd": "17",
     "next_race": null,
@@ -142,294 +406,30 @@
     "total_days": null,
     "day_label": "初日",
     "grade_label": "一般",
-    "event_title": "にっぽん未来プロジェクト競走in宮島",
-    "first_race_time": "10:59",
+    "event_title": "日刊スポーツ栄光楯新春広島ダービー",
+    "first_race_time": "10:21",
     "card_band": "day",
     "card_tone": "day",
     "race_times": [
       {
         "rno": 1,
-        "cutoff": "10:59"
-      },
-      {
-        "rno": 2,
-        "cutoff": "11:28"
-      },
-      {
-        "rno": 3,
-        "cutoff": "11:56"
-      },
-      {
-        "rno": 4,
-        "cutoff": "12:23"
-      },
-      {
-        "rno": 5,
-        "cutoff": "12:52"
-      },
-      {
-        "rno": 6,
-        "cutoff": "13:22"
-      },
-      {
-        "rno": 7,
-        "cutoff": "13:59"
-      },
-      {
-        "rno": 8,
-        "cutoff": "14:26"
-      },
-      {
-        "rno": 9,
-        "cutoff": "14:58"
-      },
-      {
-        "rno": 10,
-        "cutoff": "15:33"
-      },
-      {
-        "rno": 11,
-        "cutoff": "16:07"
-      },
-      {
-        "rno": 12,
-        "cutoff": "16:40"
-      }
-    ]
-  },
-  {
-    "slot": "today",
-    "date": "2026-04-10",
-    "name": "丸亀",
-    "jcd": "15",
-    "next_race": 9,
-    "next_display": "9R 19:14",
-    "day": 2,
-    "total_days": null,
-    "day_label": "2日目",
-    "grade_label": "一般",
-    "event_title": "外向発売所「Bポートまるがめ」リニューアル記念",
-    "first_race_time": "15:25",
-    "card_band": "evening",
-    "card_tone": "evening",
-    "race_times": [
-      {
-        "rno": 1,
-        "cutoff": "15:25"
-      },
-      {
-        "rno": 2,
-        "cutoff": "15:53"
-      },
-      {
-        "rno": 3,
-        "cutoff": "16:22"
-      },
-      {
-        "rno": 4,
-        "cutoff": "16:52"
-      },
-      {
-        "rno": 5,
-        "cutoff": "17:19"
-      },
-      {
-        "rno": 6,
-        "cutoff": "17:46"
-      },
-      {
-        "rno": 7,
-        "cutoff": "18:13"
-      },
-      {
-        "rno": 8,
-        "cutoff": "18:43"
-      },
-      {
-        "rno": 9,
-        "cutoff": "19:14"
-      },
-      {
-        "rno": 10,
-        "cutoff": "19:47"
-      },
-      {
-        "rno": 11,
-        "cutoff": "20:16"
-      },
-      {
-        "rno": 12,
-        "cutoff": "20:45"
-      }
-    ]
-  },
-  {
-    "slot": "today",
-    "date": "2026-04-10",
-    "name": "びわこ",
-    "jcd": "11",
-    "next_race": null,
-    "next_display": null,
-    "day": 3,
-    "total_days": null,
-    "day_label": "3日目",
-    "grade_label": "一般",
-    "event_title": "BOATRACE振興会会長賞",
-    "first_race_time": "10:41",
-    "card_band": "day",
-    "card_tone": "day",
-    "race_times": [
-      {
-        "rno": 1,
-        "cutoff": "10:41"
-      },
-      {
-        "rno": 2,
-        "cutoff": "11:10"
-      },
-      {
-        "rno": 3,
-        "cutoff": "11:37"
-      },
-      {
-        "rno": 4,
-        "cutoff": "12:04"
-      },
-      {
-        "rno": 5,
-        "cutoff": "12:32"
-      },
-      {
-        "rno": 6,
-        "cutoff": "13:02"
-      },
-      {
-        "rno": 7,
-        "cutoff": "13:30"
-      },
-      {
-        "rno": 8,
-        "cutoff": "14:02"
-      },
-      {
-        "rno": 9,
-        "cutoff": "14:38"
-      },
-      {
-        "rno": 10,
-        "cutoff": "15:08"
-      },
-      {
-        "rno": 11,
-        "cutoff": "15:42"
-      },
-      {
-        "rno": 12,
-        "cutoff": "16:19"
-      }
-    ]
-  },
-  {
-    "slot": "today",
-    "date": "2026-04-10",
-    "name": "三国",
-    "jcd": "10",
-    "next_race": null,
-    "next_display": null,
-    "day": 6,
-    "total_days": null,
-    "day_label": "最終日",
-    "grade_label": "一般",
-    "event_title": "けーぶるちゃん。杯",
-    "first_race_time": "08:32",
-    "card_band": "morning",
-    "card_tone": "morning",
-    "race_times": [
-      {
-        "rno": 1,
-        "cutoff": "08:32"
-      },
-      {
-        "rno": 2,
-        "cutoff": "08:58"
-      },
-      {
-        "rno": 3,
-        "cutoff": "09:24"
-      },
-      {
-        "rno": 4,
-        "cutoff": "09:50"
-      },
-      {
-        "rno": 5,
         "cutoff": "10:21"
       },
       {
-        "rno": 6,
-        "cutoff": "10:50"
-      },
-      {
-        "rno": 7,
-        "cutoff": "11:20"
-      },
-      {
-        "rno": 8,
-        "cutoff": "11:50"
-      },
-      {
-        "rno": 9,
-        "cutoff": "12:25"
-      },
-      {
-        "rno": 10,
-        "cutoff": "12:58"
-      },
-      {
-        "rno": 11,
-        "cutoff": "13:33"
-      },
-      {
-        "rno": 12,
-        "cutoff": "14:12"
-      }
-    ]
-  },
-  {
-    "slot": "today",
-    "date": "2026-04-10",
-    "name": "常滑",
-    "jcd": "08",
-    "next_race": null,
-    "next_display": null,
-    "day": 5,
-    "total_days": null,
-    "day_label": "最終日",
-    "grade_label": "一般",
-    "event_title": "住信SBIネット銀行賞",
-    "first_race_time": "10:18",
-    "card_band": "day",
-    "card_tone": "day",
-    "race_times": [
-      {
-        "rno": 1,
-        "cutoff": "10:18"
-      },
-      {
         "rno": 2,
-        "cutoff": "10:45"
+        "cutoff": "10:52"
       },
       {
         "rno": 3,
-        "cutoff": "11:14"
+        "cutoff": "11:27"
       },
       {
         "rno": 4,
-        "cutoff": "11:41"
+        "cutoff": "11:54"
       },
       {
         "rno": 5,
-        "cutoff": "12:10"
+        "cutoff": "12:18"
       },
       {
         "rno": 6,
@@ -437,49 +437,709 @@
       },
       {
         "rno": 7,
-        "cutoff": "13:11"
+        "cutoff": "13:15"
       },
       {
         "rno": 8,
-        "cutoff": "13:42"
+        "cutoff": "13:41"
       },
       {
         "rno": 9,
-        "cutoff": "14:10"
+        "cutoff": "14:05"
       },
       {
         "rno": 10,
-        "cutoff": "14:45"
+        "cutoff": "14:31"
       },
       {
         "rno": 11,
-        "cutoff": "15:17"
+        "cutoff": "14:59"
       },
       {
         "rno": 12,
-        "cutoff": "16:00"
+        "cutoff": "15:30"
       }
     ]
   },
   {
     "slot": "today",
-    "date": "2026-04-10",
-    "name": "蒲郡",
-    "jcd": "07",
-    "next_race": 9,
-    "next_display": "9R 19:04",
-    "day": 6,
+    "date": "2026-12-31",
+    "name": "児島",
+    "jcd": "16",
+    "next_race": null,
+    "next_display": null,
+    "day": 4,
     "total_days": null,
-    "day_label": "6日目",
+    "day_label": "4日目",
     "grade_label": "一般",
-    "event_title": "日本モーターボート選手会会長杯争奪戦",
-    "first_race_time": "15:23",
+    "event_title": "岡山県モーターボート選手権大会",
+    "first_race_time": "10:48",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "10:48"
+      },
+      {
+        "rno": 2,
+        "cutoff": "11:16"
+      },
+      {
+        "rno": 3,
+        "cutoff": "11:44"
+      },
+      {
+        "rno": 4,
+        "cutoff": "12:14"
+      },
+      {
+        "rno": 5,
+        "cutoff": "12:50"
+      },
+      {
+        "rno": 6,
+        "cutoff": "13:19"
+      },
+      {
+        "rno": 7,
+        "cutoff": "13:46"
+      },
+      {
+        "rno": 8,
+        "cutoff": "14:15"
+      },
+      {
+        "rno": 9,
+        "cutoff": "14:46"
+      },
+      {
+        "rno": 10,
+        "cutoff": "15:18"
+      },
+      {
+        "rno": 11,
+        "cutoff": "15:50"
+      },
+      {
+        "rno": 12,
+        "cutoff": "16:22"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "丸亀",
+    "jcd": "15",
+    "next_race": null,
+    "next_display": null,
+    "day": 2,
+    "total_days": null,
+    "day_label": "2日目",
+    "grade_label": "一般",
+    "event_title": "市長杯争奪 BOATRACEまるがめ大賞",
+    "first_race_time": "15:19",
     "card_band": "evening",
     "card_tone": "evening",
     "race_times": [
       {
         "rno": 1,
+        "cutoff": "15:19"
+      },
+      {
+        "rno": 2,
+        "cutoff": "15:43"
+      },
+      {
+        "rno": 3,
+        "cutoff": "16:11"
+      },
+      {
+        "rno": 4,
+        "cutoff": "16:40"
+      },
+      {
+        "rno": 5,
+        "cutoff": "17:06"
+      },
+      {
+        "rno": 6,
+        "cutoff": "17:31"
+      },
+      {
+        "rno": 7,
+        "cutoff": "17:58"
+      },
+      {
+        "rno": 8,
+        "cutoff": "18:28"
+      },
+      {
+        "rno": 9,
+        "cutoff": "18:58"
+      },
+      {
+        "rno": 10,
+        "cutoff": "19:36"
+      },
+      {
+        "rno": 11,
+        "cutoff": "20:08"
+      },
+      {
+        "rno": 12,
+        "cutoff": "20:36"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "鳴門",
+    "jcd": "14",
+    "next_race": null,
+    "next_display": null,
+    "day": 4,
+    "total_days": null,
+    "day_label": "4日目",
+    "grade_label": "一般",
+    "event_title": "松竹杯競走",
+    "first_race_time": "08:35",
+    "card_band": "morning",
+    "card_tone": "morning",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "08:35"
+      },
+      {
+        "rno": 2,
+        "cutoff": "09:01"
+      },
+      {
+        "rno": 3,
+        "cutoff": "09:27"
+      },
+      {
+        "rno": 4,
+        "cutoff": "09:53"
+      },
+      {
+        "rno": 5,
+        "cutoff": "10:23"
+      },
+      {
+        "rno": 6,
+        "cutoff": "10:54"
+      },
+      {
+        "rno": 7,
+        "cutoff": "11:21"
+      },
+      {
+        "rno": 8,
+        "cutoff": "11:48"
+      },
+      {
+        "rno": 9,
+        "cutoff": "12:16"
+      },
+      {
+        "rno": 10,
+        "cutoff": "12:52"
+      },
+      {
+        "rno": 11,
+        "cutoff": "13:31"
+      },
+      {
+        "rno": 12,
+        "cutoff": "14:07"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "住之江",
+    "jcd": "12",
+    "next_race": null,
+    "next_display": null,
+    "day": 6,
+    "total_days": null,
+    "day_label": "最終日",
+    "grade_label": "G3",
+    "event_title": "クイーンズクライマックス／G3QCシリーズ",
+    "first_race_time": "12:01",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "12:01"
+      },
+      {
+        "rno": 2,
+        "cutoff": "12:28"
+      },
+      {
+        "rno": 3,
+        "cutoff": "12:56"
+      },
+      {
+        "rno": 4,
+        "cutoff": "13:25"
+      },
+      {
+        "rno": 5,
+        "cutoff": "13:54"
+      },
+      {
+        "rno": 6,
+        "cutoff": "14:23"
+      },
+      {
+        "rno": 7,
+        "cutoff": "14:52"
+      },
+      {
+        "rno": 8,
+        "cutoff": "15:22"
+      },
+      {
+        "rno": 9,
+        "cutoff": "15:52"
+      },
+      {
+        "rno": 10,
+        "cutoff": "16:24"
+      },
+      {
+        "rno": 11,
+        "cutoff": "16:59"
+      },
+      {
+        "rno": 12,
+        "cutoff": "17:40"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "津",
+    "jcd": "09",
+    "next_race": null,
+    "next_display": null,
+    "day": 3,
+    "total_days": null,
+    "day_label": "3日目",
+    "grade_label": "一般",
+    "event_title": "伊勢新聞社新春レース",
+    "first_race_time": "10:34",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "10:34"
+      },
+      {
+        "rno": 2,
+        "cutoff": "11:04"
+      },
+      {
+        "rno": 3,
+        "cutoff": "11:31"
+      },
+      {
+        "rno": 4,
+        "cutoff": "11:57"
+      },
+      {
+        "rno": 5,
+        "cutoff": "12:24"
+      },
+      {
+        "rno": 6,
+        "cutoff": "12:54"
+      },
+      {
+        "rno": 7,
+        "cutoff": "13:21"
+      },
+      {
+        "rno": 8,
+        "cutoff": "13:48"
+      },
+      {
+        "rno": 9,
+        "cutoff": "14:17"
+      },
+      {
+        "rno": 10,
+        "cutoff": "14:48"
+      },
+      {
+        "rno": 11,
+        "cutoff": "15:27"
+      },
+      {
+        "rno": 12,
+        "cutoff": "16:03"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "常滑",
+    "jcd": "08",
+    "next_race": null,
+    "next_display": null,
+    "day": 1,
+    "total_days": null,
+    "day_label": "初日",
+    "grade_label": "一般",
+    "event_title": "常滑市長杯争奪2027新春特別競走",
+    "first_race_time": "10:17",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "10:17"
+      },
+      {
+        "rno": 2,
+        "cutoff": "10:43"
+      },
+      {
+        "rno": 3,
+        "cutoff": "11:10"
+      },
+      {
+        "rno": 4,
+        "cutoff": "11:37"
+      },
+      {
+        "rno": 5,
+        "cutoff": "12:03"
+      },
+      {
+        "rno": 6,
+        "cutoff": "12:31"
+      },
+      {
+        "rno": 7,
+        "cutoff": "12:59"
+      },
+      {
+        "rno": 8,
+        "cutoff": "13:29"
+      },
+      {
+        "rno": 9,
+        "cutoff": "13:58"
+      },
+      {
+        "rno": 10,
+        "cutoff": "14:28"
+      },
+      {
+        "rno": 11,
+        "cutoff": "15:00"
+      },
+      {
+        "rno": 12,
+        "cutoff": "15:40"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "浜名湖",
+    "jcd": "06",
+    "next_race": null,
+    "next_display": null,
+    "day": 3,
+    "total_days": null,
+    "day_label": "3日目",
+    "grade_label": "一般",
+    "event_title": "静岡新聞社・静岡放送New Year’s Cup",
+    "first_race_time": "10:31",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "10:31"
+      },
+      {
+        "rno": 2,
+        "cutoff": "10:58"
+      },
+      {
+        "rno": 3,
+        "cutoff": "11:23"
+      },
+      {
+        "rno": 4,
+        "cutoff": "11:50"
+      },
+      {
+        "rno": 5,
+        "cutoff": "12:22"
+      },
+      {
+        "rno": 6,
+        "cutoff": "13:03"
+      },
+      {
+        "rno": 7,
+        "cutoff": "13:33"
+      },
+      {
+        "rno": 8,
+        "cutoff": "14:00"
+      },
+      {
+        "rno": 9,
+        "cutoff": "14:37"
+      },
+      {
+        "rno": 10,
+        "cutoff": "15:07"
+      },
+      {
+        "rno": 11,
+        "cutoff": "15:37"
+      },
+      {
+        "rno": 12,
+        "cutoff": "16:04"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "多摩川",
+    "jcd": "05",
+    "next_race": null,
+    "next_display": null,
+    "day": 6,
+    "total_days": null,
+    "day_label": "最終日",
+    "grade_label": "一般",
+    "event_title": "多摩川カップ",
+    "first_race_time": "10:30",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "10:30"
+      },
+      {
+        "rno": 2,
+        "cutoff": "10:57"
+      },
+      {
+        "rno": 3,
+        "cutoff": "11:25"
+      },
+      {
+        "rno": 4,
+        "cutoff": "11:52"
+      },
+      {
+        "rno": 5,
+        "cutoff": "12:19"
+      },
+      {
+        "rno": 6,
+        "cutoff": "12:46"
+      },
+      {
+        "rno": 7,
+        "cutoff": "13:13"
+      },
+      {
+        "rno": 8,
+        "cutoff": "13:43"
+      },
+      {
+        "rno": 9,
+        "cutoff": "14:13"
+      },
+      {
+        "rno": 10,
+        "cutoff": "14:42"
+      },
+      {
+        "rno": 11,
+        "cutoff": "15:12"
+      },
+      {
+        "rno": 12,
+        "cutoff": "15:45"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "平和島",
+    "jcd": "04",
+    "next_race": null,
+    "next_display": null,
+    "day": 6,
+    "total_days": null,
+    "day_label": "最終日",
+    "grade_label": "G1",
+    "event_title": "BTS横浜開設19周年記念",
+    "first_race_time": "10:51",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "10:51"
+      },
+      {
+        "rno": 2,
+        "cutoff": "11:18"
+      },
+      {
+        "rno": 3,
+        "cutoff": "11:45"
+      },
+      {
+        "rno": 4,
+        "cutoff": "12:12"
+      },
+      {
+        "rno": 5,
+        "cutoff": "12:40"
+      },
+      {
+        "rno": 6,
+        "cutoff": "13:08"
+      },
+      {
+        "rno": 7,
+        "cutoff": "13:36"
+      },
+      {
+        "rno": 8,
+        "cutoff": "14:03"
+      },
+      {
+        "rno": 9,
+        "cutoff": "14:33"
+      },
+      {
+        "rno": 10,
+        "cutoff": "15:03"
+      },
+      {
+        "rno": 11,
+        "cutoff": "15:34"
+      },
+      {
+        "rno": 12,
+        "cutoff": "16:07"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "戸田",
+    "jcd": "02",
+    "next_race": null,
+    "next_display": null,
+    "day": 5,
+    "total_days": null,
+    "day_label": "最終日",
+    "grade_label": "一般",
+    "event_title": "ゴールドカップ・デイリースポーツ杯",
+    "first_race_time": "10:45",
+    "card_band": "day",
+    "card_tone": "day",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "10:45"
+      },
+      {
+        "rno": 2,
+        "cutoff": "11:12"
+      },
+      {
+        "rno": 3,
+        "cutoff": "11:39"
+      },
+      {
+        "rno": 4,
+        "cutoff": "12:06"
+      },
+      {
+        "rno": 5,
+        "cutoff": "12:33"
+      },
+      {
+        "rno": 6,
+        "cutoff": "13:00"
+      },
+      {
+        "rno": 7,
+        "cutoff": "13:27"
+      },
+      {
+        "rno": 8,
+        "cutoff": "13:55"
+      },
+      {
+        "rno": 9,
+        "cutoff": "14:23"
+      },
+      {
+        "rno": 10,
+        "cutoff": "14:52"
+      },
+      {
+        "rno": 11,
         "cutoff": "15:23"
+      },
+      {
+        "rno": 12,
+        "cutoff": "15:55"
+      }
+    ]
+  },
+  {
+    "slot": "today",
+    "date": "2026-12-31",
+    "name": "桐生",
+    "jcd": "01",
+    "next_race": null,
+    "next_display": null,
+    "day": 5,
+    "total_days": null,
+    "day_label": "最終日",
+    "grade_label": "一般",
+    "event_title": "ドラキリュウナイトカップ",
+    "first_race_time": "15:25",
+    "card_band": "evening",
+    "card_tone": "evening",
+    "race_times": [
+      {
+        "rno": 1,
+        "cutoff": "15:25"
       },
       {
         "rno": 2,
@@ -491,171 +1151,39 @@
       },
       {
         "rno": 4,
-        "cutoff": "16:42"
+        "cutoff": "16:45"
       },
       {
         "rno": 5,
-        "cutoff": "17:10"
+        "cutoff": "17:11"
       },
       {
         "rno": 6,
-        "cutoff": "17:37"
+        "cutoff": "17:36"
       },
       {
         "rno": 7,
-        "cutoff": "18:04"
+        "cutoff": "18:03"
       },
       {
         "rno": 8,
-        "cutoff": "18:33"
+        "cutoff": "18:40"
       },
       {
         "rno": 9,
-        "cutoff": "19:04"
+        "cutoff": "19:11"
       },
       {
         "rno": 10,
-        "cutoff": "19:36"
+        "cutoff": "19:42"
       },
       {
         "rno": 11,
-        "cutoff": "20:07"
+        "cutoff": "20:13"
       },
       {
         "rno": 12,
-        "cutoff": "20:38"
-      }
-    ]
-  },
-  {
-    "slot": "today",
-    "date": "2026-04-10",
-    "name": "浜名湖",
-    "jcd": "06",
-    "next_race": null,
-    "next_display": null,
-    "day": 2,
-    "total_days": null,
-    "day_label": "2日目",
-    "grade_label": "一般",
-    "event_title": "ルーキーシリーズ第8戦 スカパー！・JLC杯",
-    "first_race_time": "11:32",
-    "card_band": "day",
-    "card_tone": "day",
-    "race_times": [
-      {
-        "rno": 1,
-        "cutoff": "11:32"
-      },
-      {
-        "rno": 2,
-        "cutoff": "11:58"
-      },
-      {
-        "rno": 3,
-        "cutoff": "12:28"
-      },
-      {
-        "rno": 4,
-        "cutoff": "12:54"
-      },
-      {
-        "rno": 5,
-        "cutoff": "13:25"
-      },
-      {
-        "rno": 6,
-        "cutoff": "13:54"
-      },
-      {
-        "rno": 7,
-        "cutoff": "14:34"
-      },
-      {
-        "rno": 8,
-        "cutoff": "15:02"
-      },
-      {
-        "rno": 9,
-        "cutoff": "15:37"
-      },
-      {
-        "rno": 10,
-        "cutoff": "16:09"
-      },
-      {
-        "rno": 11,
-        "cutoff": "16:37"
-      },
-      {
-        "rno": 12,
-        "cutoff": "17:08"
-      }
-    ]
-  },
-  {
-    "slot": "today",
-    "date": "2026-04-10",
-    "name": "戸田",
-    "jcd": "02",
-    "next_race": null,
-    "next_display": null,
-    "day": 6,
-    "total_days": null,
-    "day_label": "最終日",
-    "grade_label": "一般",
-    "event_title": "にっぽん未来プロジェクト競走in戸田",
-    "first_race_time": "10:47",
-    "card_band": "day",
-    "card_tone": "day",
-    "race_times": [
-      {
-        "rno": 1,
-        "cutoff": "10:47"
-      },
-      {
-        "rno": 2,
-        "cutoff": "11:16"
-      },
-      {
-        "rno": 3,
-        "cutoff": "11:45"
-      },
-      {
-        "rno": 4,
-        "cutoff": "12:14"
-      },
-      {
-        "rno": 5,
-        "cutoff": "12:44"
-      },
-      {
-        "rno": 6,
-        "cutoff": "13:14"
-      },
-      {
-        "rno": 7,
-        "cutoff": "13:45"
-      },
-      {
-        "rno": 8,
-        "cutoff": "14:16"
-      },
-      {
-        "rno": 9,
-        "cutoff": "14:48"
-      },
-      {
-        "rno": 10,
-        "cutoff": "15:21"
-      },
-      {
-        "rno": 11,
-        "cutoff": "15:55"
-      },
-      {
-        "rno": 12,
-        "cutoff": "16:30"
+        "cutoff": "20:41"
       }
     ]
   }

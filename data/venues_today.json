@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "checked_at": "2026-12-31T15:01:38.307515+09:00",
+  "checked_at": "2026-12-31T23:21:26.087134+09:00",
   "blocked": false,
   "held_places": [
     "多摩川",
@@ -52,9 +52,9 @@
       "name": "多摩川",
       "jcd": "05",
       "held": true,
-      "next_race": 11,
-      "next_cutoff": "2026-12-31T15:12:00+09:00",
-      "next_display": "11R 15:12",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
@@ -128,9 +128,9 @@
       "name": "常滑",
       "jcd": "08",
       "held": true,
-      "next_race": 12,
-      "next_cutoff": "2026-12-31T15:40:00+09:00",
-      "next_display": "12R 15:40",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
@@ -186,9 +186,9 @@
       "name": "津",
       "jcd": "09",
       "held": true,
-      "next_race": 11,
-      "next_cutoff": "2026-12-31T15:27:00+09:00",
-      "next_display": "11R 15:27",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
@@ -325,9 +325,9 @@
       "name": "下関",
       "jcd": "19",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-31T15:17:00+09:00",
-      "next_display": "1R 15:17",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
@@ -468,9 +468,9 @@
       "name": "大村",
       "jcd": "24",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-31T17:41:00+09:00",
-      "next_display": "1R 17:41",
+      "next_race": null,
+      "next_cutoff": null,
+      "next_display": null,
       "cutoffs": [
         {
           "rno": 1,
@@ -502,23 +502,23 @@
         },
         {
           "rno": 8,
-          "time": "20:53"
+          "time": "20:59"
         },
         {
           "rno": 9,
-          "time": "21:16"
+          "time": "21:25"
         },
         {
           "rno": 10,
-          "time": "21:39"
+          "time": "21:51"
         },
         {
           "rno": 11,
-          "time": "22:02"
+          "time": "22:18"
         },
         {
           "rno": 12,
-          "time": "22:25"
+          "time": "22:43"
         }
       ]
     }
