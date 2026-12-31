@@ -1,13 +1,15 @@
 {
   "date": "2026-12-31",
-  "checked_at": "2026-12-31T03:31:15.681332+09:00",
+  "checked_at": "2026-12-31T09:01:10.145992+09:00",
   "blocked": false,
   "held_places": [
     "多摩川",
+    "常滑",
     "津",
     "下関",
     "福岡",
-    "唐津"
+    "唐津",
+    "大村"
   ],
   "venues": [
     {
@@ -125,11 +127,60 @@
     {
       "name": "常滑",
       "jcd": "08",
-      "held": false,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
-      "cutoffs": null
+      "held": true,
+      "next_race": 1,
+      "next_cutoff": "2026-12-31T10:17:00+09:00",
+      "next_display": "1R 10:17",
+      "cutoffs": [
+        {
+          "rno": 1,
+          "time": "10:17"
+        },
+        {
+          "rno": 2,
+          "time": "10:43"
+        },
+        {
+          "rno": 3,
+          "time": "11:10"
+        },
+        {
+          "rno": 4,
+          "time": "11:37"
+        },
+        {
+          "rno": 5,
+          "time": "12:03"
+        },
+        {
+          "rno": 6,
+          "time": "12:31"
+        },
+        {
+          "rno": 7,
+          "time": "12:59"
+        },
+        {
+          "rno": 8,
+          "time": "13:29"
+        },
+        {
+          "rno": 9,
+          "time": "13:58"
+        },
+        {
+          "rno": 10,
+          "time": "14:28"
+        },
+        {
+          "rno": 11,
+          "time": "15:00"
+        },
+        {
+          "rno": 12,
+          "time": "15:40"
+        }
+      ]
     },
     {
       "name": "津",
@@ -359,9 +410,9 @@
       "name": "唐津",
       "jcd": "23",
       "held": true,
-      "next_race": 1,
-      "next_cutoff": "2026-12-31T08:41:00+09:00",
-      "next_display": "1R 8:41",
+      "next_race": 2,
+      "next_cutoff": "2026-12-31T09:07:00+09:00",
+      "next_display": "2R 9:07",
       "cutoffs": [
         {
           "rno": 1,
@@ -416,11 +467,60 @@
     {
       "name": "大村",
       "jcd": "24",
-      "held": false,
-      "next_race": null,
-      "next_cutoff": null,
-      "next_display": null,
-      "cutoffs": null
+      "held": true,
+      "next_race": 1,
+      "next_cutoff": "2026-12-31T17:41:00+09:00",
+      "next_display": "1R 17:41",
+      "cutoffs": [
+        {
+          "rno": 1,
+          "time": "17:41"
+        },
+        {
+          "rno": 2,
+          "time": "18:08"
+        },
+        {
+          "rno": 3,
+          "time": "18:34"
+        },
+        {
+          "rno": 4,
+          "time": "19:03"
+        },
+        {
+          "rno": 5,
+          "time": "19:30"
+        },
+        {
+          "rno": 6,
+          "time": "19:56"
+        },
+        {
+          "rno": 7,
+          "time": "20:25"
+        },
+        {
+          "rno": 8,
+          "time": "20:53"
+        },
+        {
+          "rno": 9,
+          "time": "21:16"
+        },
+        {
+          "rno": 10,
+          "time": "21:39"
+        },
+        {
+          "rno": 11,
+          "time": "22:02"
+        },
+        {
+          "rno": 12,
+          "time": "22:25"
+        }
+      ]
     }
   ]
 }
